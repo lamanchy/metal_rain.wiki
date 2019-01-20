@@ -19,7 +19,8 @@
 
 ### Shield generator
 
-**Energy:** 
+**Energy:** 10k
+**Consumption:** 5/s (on hit decrease energy based on ship debris size)
 
 ### Autogun
 
