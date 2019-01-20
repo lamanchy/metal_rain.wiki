@@ -1,7 +1,7 @@
 ## Controlls
 
 - **LMB:** Queue action
-- **1-x:** Select unit (1 is mothership, rest are robots)
+- **1-9?:** Select unit (1 is mothership, rest are robots)
 - **A/D:** Camera rotation
 - **S:** Stop all cations
 - **Q:** Cancel last action
