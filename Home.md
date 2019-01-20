@@ -1,3 +1,10 @@
+## Controlls
+
+**LMB:** Queue action
+**A/D:** Camera rotation
+**S:** Stop all cations
+**Q:** Cancel last action
+
 ## Units
 
 ### Mothership
