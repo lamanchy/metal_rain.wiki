@@ -1,35 +1,35 @@
 ## Controlls
 
-**LMB:** Queue action
-**A/D:** Camera rotation
-**S:** Stop all cations
-**Q:** Cancel last action
+- **LMB:** Queue action
+- **A/D:** Camera rotation
+- **S:** Stop all cations
+- **Q:** Cancel last action
 
 ## Units
 
 ### Mothership
 
-**Energy:** 1m
-**Consumption:** 100/s (with not implemented generators)
+- **Energy:** 1m
+- **Consumption:** 100/s (with not implemented generators)
 
 ### Robots
 
-**Energy:** 10k
-**Consumption:** 50/s
+- **Energy:** 10k
+- **Consumption:** 50/s
 
 ## Buildings
 
 ### Extraction coils
 
-**Energy:** 100k (max)
-**Consumption:** 0/s
+- **Energy:** 100k (max)
+- **Consumption:** 0/s
 
 ### Shield generator
 
-**Energy:** 10k
-**Consumption:** 5/s (on hit decrease energy based on ship debris size)
+- **Energy:** 10k
+- **Consumption:** 5/s (on hit decrease energy based on ship debris size)
 
 ### Autogun
 
-**Energy:** 10k
-**Consumption:** 1k/shot
+- **Energy:** 10k
+- **Consumption:** 1k/shot
