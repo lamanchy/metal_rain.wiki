@@ -1,0 +1,1 @@
+Welcome to the metal_rain wiki!
