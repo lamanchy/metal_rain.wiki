@@ -2,6 +2,7 @@
 
 - **LMB:** Queue action
 - **1-9?:** Select unit (1 is mothership, rest are robots)
+- **W:** Build building
 - **A/D:** Camera rotation
 - **S:** Stop all actions
 - **Q:** Cancel last action
